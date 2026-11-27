@@ -254,7 +254,7 @@ Run: `/git commit`
 
 **Steps (each outward step after Fernando's ok):**
 1. `gh repo fork noctalia-dev/community-palettes --clone --remote` into the scratchpad; `git checkout -b terminal-noir`.
-2. `mkdir "Terminal Noir" && cp ~/dev/projects/terminalnoir/ports/noctalia/"Terminal Noir.json" "Terminal Noir/"`.
+2. `mkdir "Terminal Noir" && cp ~/hub/projects/terminalnoir/ports/noctalia/"Terminal Noir.json" "Terminal Noir/"`.
 3. Run their check exactly as CI does: `./.github/workflows/contrast-check.sh "Terminal Noir"/*.json --all`. Expected: no failure and no warning. If it rejects uppercase hex, report and stop (the port would need lowercase, a generator change in this repo first).
 4. Do not touch `registry.json`. Commit only the new directory.
 5. Show Fernando the diff and the PR body; on his ok, push and `gh pr create` with both screenshots (`noctalia.png`, `noctalia-paper.png`) uploaded in the body, following their PR template.
@@ -274,7 +274,7 @@ Run: `/git commit`
 
 **Steps (each outward step after Fernando's ok):**
 1. Fork and clone `mbadolato/iTerm2-Color-Schemes`; branch `terminal-noir`.
-2. `~/dev/projects/terminalnoir/scripts/upstream/iterm2-yaml yaml/`.
+2. `~/hub/projects/terminalnoir/scripts/upstream/iterm2-yaml yaml/`.
 3. Generate with their tooling: `./generate-all.sh` with Docker if available, else `pip install -r requirements.txt` in a venv and `python3 tools/gen.py -s "Terminal Noir"` and `python3 tools/gen.py -s "Terminal Noir Paper"`.
 4. Compare their generated `ghostty/Terminal Noir` and `ghostty/Terminal Noir Paper` with `ports/ghostty/terminal-noir-dark` and `-light`: the palette slots, background, foreground, cursor and selection must match. A difference means `gen.py` adjusted a color; report it instead of submitting.
 5. `pushd tools && python3 -m screenshot_gen && popd` for the screenshots; add the README entries and a `CREDITS.md` line as the guide says.

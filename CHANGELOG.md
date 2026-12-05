@@ -6,6 +6,15 @@ This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-05
+
+### Changed
+
+- Select text in amber (`accent.primary`) with `accent.onPrimary` text in Ghostty, kitty, Alacritty, iTerm2, Noctalia's terminal template, Neovim and Vim (`Visual`), micro, fish (vi-mode selection), Zen Browser and the VS Code integrated terminal.
+- Use a translucent amber wash for the text selection in the VS Code editor, Hyper and Obsidian, which only take a background color, so the text keeps its own color.
+- Keep `surface.selection` for selected rows and menus (`PmenuSel`, fish search matches) and relabel it on the website and in the README.
+- Select text in amber on the website.
+
 ## [0.3.2] - 2026-11-12
 
 ### Added

@@ -36,8 +36,8 @@
   }
 
   ::selection {
-    background: var(--color-selection);
-    color: var(--color-fg);
+    background: var(--color-accent);
+    color: var(--color-on-accent);
   }
 
   :focus-visible {

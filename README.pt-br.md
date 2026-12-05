@@ -77,7 +77,7 @@ Cada port tem instruções de instalação em inglês (`README.md`) e em portugu
 | `surface.elevated` | `#18181B` | barras de ferramentas, aba ativa, cards |
 | `surface.border` | `#222226` | linhas finas |
 | `surface.outline` | `#64646B` | bordas que delimitam alvos |
-| `surface.selection` | `#52525B` | seleção de texto |
+| `surface.selection` | `#52525B` | linhas e menus selecionados (texto selecionado usa `accent.primary`) |
 | `text.primary` | `#F4F4F5` | texto principal |
 | `text.muted` | `#A1A1AA` | texto secundário, comentários |
 | `text.faint` | `#6B6B74` | números de linha, desabilitado |

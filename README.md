@@ -77,7 +77,7 @@ Every port has install steps in English (`README.md`) and Portuguese (`README.pt
 | `surface.elevated` | `#18181B` | toolbars, active tab, cards |
 | `surface.border` | `#222226` | hairlines |
 | `surface.outline` | `#64646B` | borders that delimit targets |
-| `surface.selection` | `#52525B` | text selection |
+| `surface.selection` | `#52525B` | selected rows and menus (selected text uses `accent.primary`) |
 | `text.primary` | `#F4F4F5` | body text |
 | `text.muted` | `#A1A1AA` | secondary text, comments |
 | `text.faint` | `#6B6B74` | line numbers, disabled |

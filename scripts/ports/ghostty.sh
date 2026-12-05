@@ -17,8 +17,8 @@ build_ghostty() {
                       "foreground = \($c.text.primary)",
                       "cursor-color = \($c.accent.primary)",
                       "cursor-text = \($c.accent.onPrimary)",
-                      "selection-background = \($c.surface.selection)",
-                      "selection-foreground = \($c.text.primary)"])
+                      "selection-background = \($c.accent.primary)",
+                      "selection-foreground = \($c.accent.onPrimary)"])
                 | .[] | ascii_downcase' "$PALETTE"
         } > "$OUT/ports/ghostty/terminal-noir-$v"
     done

@@ -26,7 +26,7 @@ build_fish() {
             k("fish_color_gray"; $c.text.faint),
             "fish_color_valid_path --underline",
             "fish_color_history_current --bold",
-            bg("fish_color_selection"; $c.surface.selection),
+            "fish_color_selection \(hex($c.accent.onPrimary)) --background=\(hex($c.accent.primary))",
             bg("fish_color_search_match"; $c.surface.selection),
             k("fish_color_cancel"; $c.accent.error),
             k("fish_color_cwd"; $c.accent.primary),

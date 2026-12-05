@@ -16,8 +16,8 @@ text = "#FBFAF7"
 cursor = "#0663D0"
 
 [colors.selection]
-text = "#1C1A17"
-background = "#D6D2C8"
+text = "#FBFAF7"
+background = "#865700"
 
 [colors.search.matches]
 foreground = "#FBFAF7"

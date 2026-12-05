@@ -51,7 +51,7 @@ build_micro() {
             l("diff-modified"; $c.accent.warning),
             l("diff-deleted"; $c.accent.error),
             l("match-brace"; "\($c.accent.onPrimary),\($c.accent.primary)"),
-            l("selection"; "\($c.text.primary),\($c.surface.selection)"),
+            l("selection"; "\($c.accent.onPrimary),\($c.accent.primary)"),
             l("divider"; "\($c.surface.outline),\($c.surface.base)"),
             l("scrollbar"; "\($c.surface.outline),\($c.surface.raised)"),
             l("message"; $c.text.primary),

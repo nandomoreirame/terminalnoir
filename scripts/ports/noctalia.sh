@@ -26,8 +26,8 @@ build_noctalia() {
                 foreground: $c.text.primary,
                 cursor: $c.accent.primary,
                 cursorText: $c.accent.onPrimary,
-                selectionBg: $c.surface.selection,
-                selectionFg: $c.text.primary,
+                selectionBg: $c.accent.primary,
+                selectionFg: $c.accent.onPrimary,
                 normal: $c.ansi.normal,
                 bright: $c.ansi.bright
             }

@@ -52,8 +52,8 @@ build_zen() {
             "    color: \($c.accent.primary) !important;",
             "  }",
             "  ::selection {",
-            "    background-color: \($c.surface.selection) !important;",
-            "    color: \($c.text.primary) !important;",
+            "    background-color: \($c.accent.primary) !important;",
+            "    color: \($c.accent.onPrimary) !important;",
             "  }",
             "}";
         "/* Terminal Noir for Zen Browser (dark and light). https://terminalnoir.web.app",

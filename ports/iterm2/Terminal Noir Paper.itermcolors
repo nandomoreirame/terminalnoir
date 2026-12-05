@@ -282,26 +282,26 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.7843137254901961</real>
+		<real>0</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.8235294117647058</real>
+		<real>0.3411764705882353</real>
 		<key>Red Component</key>
-		<real>0.8392156862745098</real>
+		<real>0.5254901960784314</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.09019607843137255</real>
+		<real>0.9686274509803922</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.10196078431372549</real>
+		<real>0.9803921568627451</real>
 		<key>Red Component</key>
-		<real>0.10980392156862745</real>
+		<real>0.984313725490196</real>
 	</dict>
 	<key>Link Color</key>
 	<dict>

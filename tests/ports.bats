@@ -42,7 +42,7 @@ PORTS="$PROJECT_ROOT/ports"
         [ "$(itermcolor "$f" 'Foreground Color')" = "$(srgb "$(pal $v text.primary)")" ]
         [ "$(itermcolor "$f" 'Cursor Color')" = "$(srgb "$(pal $v accent.primary)")" ]
         [ "$(itermcolor "$f" 'Cursor Text Color')" = "$(srgb "$(pal $v accent.onPrimary)")" ]
-        [ "$(itermcolor "$f" 'Selection Color')" = "$(srgb "$(pal $v surface.selection)")" ]
+        [ "$(itermcolor "$f" 'Selection Color')" = "$(srgb "$(pal $v accent.primary)")" ]
         [ "$(itermcolor "$f" 'Link Color')" = "$(srgb "$(pal $v accent.info)")" ]
         [ "$(itermcolor "$f" 'Ansi 3 Color')" = "$(srgb "$(pal $v ansi.normal.yellow)")" ]
         [ "$(itermcolor "$f" 'Ansi 15 Color')" = "$(srgb "$(pal $v ansi.bright.white)")" ]
@@ -79,7 +79,7 @@ PORTS="$PROJECT_ROOT/ports"
         [ "$(fishcolor "$f" "$v" fish_color_keyword)" = "$(pal $v accent.primary | hex6)" ]
         [ "$(fishcolor "$f" "$v" fish_color_quote)" = "$(pal $v accent.success | hex6)" ]
         [ "$(fishcolor "$f" "$v" fish_color_error)" = "$(pal $v accent.error | hex6)" ]
-        [ "$(fishcolor "$f" "$v" fish_color_selection)" = "--background=$(pal $v surface.selection | hex6)" ]
+        [ "$(fishcolor "$f" "$v" fish_color_search_match)" = "--background=$(pal $v surface.selection | hex6)" ]
     done
     if command -v fish >/dev/null 2>&1; then
         local cfg

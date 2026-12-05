@@ -34,8 +34,8 @@ build_iterm2() {
             color("Bold Color"; $c.text.primary),
             color("Cursor Color"; $c.accent.primary),
             color("Cursor Text Color"; $c.accent.onPrimary),
-            color("Selection Color"; $c.surface.selection),
-            color("Selected Text Color"; $c.text.primary),
+            color("Selection Color"; $c.accent.primary),
+            color("Selected Text Color"; $c.accent.onPrimary),
             color("Link Color"; $c.accent.info),
             "</dict>",
             "</plist>"' "$PALETTE" > "$OUT/ports/iterm2/$name.itermcolors"

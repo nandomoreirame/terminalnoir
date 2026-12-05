@@ -48,8 +48,8 @@
     color: #F5A623 !important;
   }
   ::selection {
-    background-color: #52525B !important;
-    color: #F4F4F5 !important;
+    background-color: #F5A623 !important;
+    color: #0B0B0C !important;
   }
 }
 
@@ -100,7 +100,7 @@
     color: #865700 !important;
   }
   ::selection {
-    background-color: #D6D2C8 !important;
-    color: #1C1A17 !important;
+    background-color: #865700 !important;
+    color: #FBFAF7 !important;
   }
 }

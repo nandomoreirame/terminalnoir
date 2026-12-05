@@ -20,7 +20,7 @@ fish_color_autosuggestion 88837a
 fish_color_gray 88837a
 fish_color_valid_path --underline
 fish_color_history_current --bold
-fish_color_selection --background=d6d2c8
+fish_color_selection fbfaf7 --background=865700
 fish_color_search_match --background=d6d2c8
 fish_color_cancel b42318
 fish_color_cwd 865700
@@ -53,7 +53,7 @@ fish_color_autosuggestion 6b6b74
 fish_color_gray 6b6b74
 fish_color_valid_path --underline
 fish_color_history_current --bold
-fish_color_selection --background=52525b
+fish_color_selection 0b0b0c --background=f5a623
 fish_color_search_match --background=52525b
 fish_color_cancel ffb7b0
 fish_color_cwd f5a623

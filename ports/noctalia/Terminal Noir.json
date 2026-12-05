@@ -21,8 +21,8 @@
       "foreground": "#F4F4F5",
       "cursor": "#F5A623",
       "cursorText": "#0B0B0C",
-      "selectionBg": "#52525B",
-      "selectionFg": "#F4F4F5",
+      "selectionBg": "#F5A623",
+      "selectionFg": "#0B0B0C",
       "normal": {
         "black": "#18181B",
         "red": "#FF7B72",
@@ -67,8 +67,8 @@
       "foreground": "#1C1A17",
       "cursor": "#865700",
       "cursorText": "#FBFAF7",
-      "selectionBg": "#D6D2C8",
-      "selectionFg": "#1C1A17",
+      "selectionBg": "#865700",
+      "selectionFg": "#FBFAF7",
       "normal": {
         "black": "#1C1A17",
         "red": "#CB1B2A",

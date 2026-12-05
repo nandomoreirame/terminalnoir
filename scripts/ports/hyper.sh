@@ -11,7 +11,7 @@ build_hyper() {
         def scheme($c): {
             background: $c.surface.base, foreground: $c.text.primary,
             cursor: $c.accent.primary, cursorAccent: $c.accent.onPrimary,
-            selection: $c.surface.selection, border: $c.surface.border,
+            selection: ($c.accent.primary + "66"), border: $c.surface.border,
             tabs: $c.surface.raised, tabActive: $c.surface.base, muted: $c.text.muted, accent: $c.accent.primary,
             colors: ([names[] as $k | {key: $k, value: $c.ansi.normal[$k]}]
                 + [names[] as $k | {key: "light\($k | cap)", value: $c.ansi.bright[$k]}] | from_entries)

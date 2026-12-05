@@ -57,7 +57,7 @@ build_obsidian() {
           "  --text-accent: \($c.accent.primary);",
           "  --text-accent-hover: \($c.accent.warning);",
           "  --text-on-accent: \($c.accent.onPrimary);",
-          "  --text-selection: \(rgba($c.surface.selection; 0.6));",
+          "  --text-selection: \(rgba($c.accent.primary; 0.4));",
           "  --text-highlight-bg: \(rgba($c.accent.primary; 0.25));",
           "",
           "  --interactive-accent: \($c.accent.primary);",

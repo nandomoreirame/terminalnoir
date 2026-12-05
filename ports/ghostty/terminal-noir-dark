@@ -21,5 +21,5 @@ background = #0b0b0c
 foreground = #f4f4f5
 cursor-color = #f5a623
 cursor-text = #0b0b0c
-selection-background = #52525b
-selection-foreground = #f4f4f5
+selection-background = #f5a623
+selection-foreground = #0b0b0c

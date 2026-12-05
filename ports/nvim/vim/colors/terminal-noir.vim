@@ -27,8 +27,8 @@ if &background ==# "light"
   hi Folded guifg=#5E5A53 guibg=#E9E6DF gui=NONE cterm=NONE
   hi VertSplit guifg=#DCD8CF guibg=NONE gui=NONE cterm=NONE
   hi WinSeparator guifg=#DCD8CF guibg=NONE gui=NONE cterm=NONE
-  hi Visual guifg=NONE guibg=#D6D2C8 gui=NONE cterm=NONE
-  hi VisualNOS guifg=NONE guibg=#D6D2C8 gui=NONE cterm=NONE
+  hi Visual guifg=#FBFAF7 guibg=#865700 gui=NONE cterm=NONE
+  hi VisualNOS guifg=#FBFAF7 guibg=#865700 gui=NONE cterm=NONE
   hi Search guifg=#FBFAF7 guibg=#8A5300 gui=NONE cterm=NONE
   hi IncSearch guifg=#FBFAF7 guibg=#865700 gui=NONE cterm=NONE
   hi CurSearch guifg=#FBFAF7 guibg=#865700 gui=NONE cterm=NONE
@@ -149,8 +149,8 @@ else
   hi Folded guifg=#A1A1AA guibg=#18181B gui=NONE cterm=NONE
   hi VertSplit guifg=#222226 guibg=NONE gui=NONE cterm=NONE
   hi WinSeparator guifg=#222226 guibg=NONE gui=NONE cterm=NONE
-  hi Visual guifg=NONE guibg=#52525B gui=NONE cterm=NONE
-  hi VisualNOS guifg=NONE guibg=#52525B gui=NONE cterm=NONE
+  hi Visual guifg=#0B0B0C guibg=#F5A623 gui=NONE cterm=NONE
+  hi VisualNOS guifg=#0B0B0C guibg=#F5A623 gui=NONE cterm=NONE
   hi Search guifg=#0B0B0C guibg=#FACF9E gui=NONE cterm=NONE
   hi IncSearch guifg=#0B0B0C guibg=#F5A623 gui=NONE cterm=NONE
   hi CurSearch guifg=#0B0B0C guibg=#F5A623 gui=NONE cterm=NONE
